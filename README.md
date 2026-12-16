@@ -1,4 +1,4 @@
-# 💙 Galery OS 2.0 Stable 🩷
+# 💙 GALERY OS 2.0 STABLE 🩷
 
 ### Linux with its own personality — Linux con personalidad propia.
 
@@ -8,24 +8,30 @@
 ![Kernel](https://img.shields.io/badge/Linux-6.12.118-orange)
 ![Architecture](https://img.shields.io/badge/Architecture-x86__64-purple)
 [![LinuxLinks](https://img.shields.io/badge/Featured-LinuxLinks-success)](https://www.linuxlinks.com/galery-os-debian-based-linux-distribution/)
-[![DistroScope](https://img.shields.io/badge/Listed-DistroScope-blue)](https://www.distroscope.com/es/distro/galery-os/)
+[![Downloads](https://img.shields.io/badge/Downloads-SourceForge-orange)](https://sourceforge.net/projects/galery-os/)
 
 ---
 
-## 🌌 ¿Qué es Galery OS?
+## 🌌 Acerca de Galery OS
 
 Galery OS 2.0 Stable es una distribución GNU/Linux basada
-en Debian 13 Trixie, creada para ofrecer una experiencia
-de escritorio moderna, atractiva, personalizable y funcional.
+en Debian 13 Trixie, desarrollada para ofrecer una experiencia
+de escritorio moderna, atractiva, funcional y personalizable.
 
-El proyecto combina la estabilidad del ecosistema Debian
-con una identidad visual propia, aplicaciones desarrolladas
-para Galery OS y un entorno gráfico diseñado para ofrecer
-una experiencia diferente desde el primer arranque.
+Su filosofía combina la estabilidad de Debian con una
+identidad visual propia, aplicaciones exclusivas y una
+experiencia gráfica cuidadosamente diseñada desde el
+arranque hasta el escritorio.
 
 Galery OS está orientado al uso cotidiano, la productividad,
-el entretenimiento, el desarrollo de software, los videojuegos
-y la administración del sistema.
+el entretenimiento, los videojuegos, el desarrollo de
+software y la administración del sistema.
+
+Nuestro objetivo es construir una distribución Linux
+con personalidad propia, capaz de ofrecer una experiencia
+diferente tanto a usuarios principiantes como avanzados.
+
+---
 
 ## 🏆 Logros y reconocimientos
 
@@ -34,42 +40,47 @@ y la administración del sistema.
 - Lanzamiento de la versión estable el 10 de diciembre de 2026.
 - Más de 1.200 descargas durante las primeras semanas,
   según las cifras comunicadas por el proyecto.
-- Incorporación al catálogo de distribuciones activas
+- Incorporación al catálogo de distribuciones Linux activas
   de LinuxLinks el 11 de diciembre de 2026.
 - Artículo dedicado a Galery OS publicado por Erik Karlsson.
-- Presencia en el catálogo internacional DistroScope.
-- Análisis externo de la ISO, con 2.792 paquetes identificados
-  y comprobación de su integridad SHA-256.
 - Incorporación anunciada por el proyecto a la lista
   de espera de DistroWatch.
 - Desarrollo e integración de siete aplicaciones propias.
-- Creación de una identidad visual reconocible.
-- Disponibilidad de una ISO Live con instalación gráfica.
+- Creación de una identidad gráfica exclusiva.
+- Desarrollo de una ISO Live con instalación gráfica.
+- Personalización completa del entorno de escritorio.
+- Integración de los ecosistemas APT y Flatpak.
+- Optimización del arranque y compresión del sistema mediante ZSTD.
 
-## 🎨 Identidad visual
+---
 
-Galery OS cuenta con una estética inspirada en los colores
-neón azul y rosa, acompañada de una personalización integral
-del entorno gráfico.
+## 🎨 Una identidad visual propia
 
-- Escritorio GNOME personalizado.
-- Decoraciones de ventanas con iluminación neón.
+Galery OS se distingue por su estética neón azul y rosa,
+su escritorio moderno y sus efectos visuales personalizados.
+
+- Escritorio GNOME 48.7 personalizado.
+- Bordes luminosos de neón azul y rosa.
 - Botones circulares de colores.
-- Animaciones de apertura, cierre y minimización.
-- Dock personalizado con efectos visuales.
+- Animaciones de apertura y cierre de ventanas.
+- Efectos de minimización y maximización.
+- Dock transparente personalizado.
 - Tema de iconos Galery-Neon.
 - Cursor animado multicolor.
 - 15 fondos de pantalla exclusivos.
 - 19 extensiones GNOME integradas.
 - Pantalla de inicio de sesión personalizada.
-- Menú de arranque GRUB con identidad Galery OS.
+- Menú GRUB con identidad Galery OS.
 - Animación de arranque Plymouth personalizada.
 - Terminal Zsh con identidad visual propia.
+- Logotipo original de Galery OS.
 
-## 🚀 Aplicaciones propias
+---
 
-Galery OS 2.0 incorpora siete aplicaciones desarrolladas
-específicamente para su ecosistema:
+## 🚀 Ecosistema de aplicaciones propias
+
+Galery OS 2.0 incluye siete aplicaciones desarrolladas
+específicamente para mejorar la experiencia del sistema.
 
 | Aplicación | Función |
 |---|---|
@@ -81,12 +92,18 @@ específicamente para su ecosistema:
 | Galery System Monitor | Supervisión de los recursos del sistema |
 | Galery Welcome | Bienvenida y orientación para nuevos usuarios |
 
+Estas aplicaciones forman parte de la identidad tecnológica
+de Galery OS y representan uno de los pilares fundamentales
+del desarrollo del proyecto.
+
+---
+
 ## 📦 Software y gestión de aplicaciones
 
-Galery OS ofrece acceso al catálogo de aplicaciones de Debian
-y al ecosistema Flatpak mediante Flathub.
+Galery OS dispone de acceso al ecosistema de software de
+Debian, además de compatibilidad con Flatpak y Flathub.
 
-Entre las aplicaciones incluidas se encuentran:
+Entre las aplicaciones y herramientas incorporadas se encuentran:
 
 - Firefox ESR
 - LibreOffice
@@ -94,15 +111,21 @@ Entre las aplicaciones incluidas se encuentran:
 - VLC Media Player
 - GNOME Software
 - Bazaar
-- Herramientas de programación y desarrollo
-- Utilidades de administración, redes y seguridad
+- Herramientas de desarrollo y programación
+- Utilidades de administración del sistema
+- Herramientas de redes y seguridad
+
+La distribución permite instalar aplicaciones mediante
+APT, Flatpak y sus centros de software gráficos.
+
+---
 
 ## ⚙️ Especificaciones técnicas
 
 | Componente | Especificación |
 |---|---|
-| Versión | Galery OS 2.0 Stable |
-| Lanzamiento | 10 de diciembre de 2026 |
+| Sistema operativo | Galery OS 2.0 Stable |
+| Fecha de lanzamiento | 10 de diciembre de 2026 |
 | Base | Debian 13 Trixie |
 | Arquitectura | AMD64 / x86_64 |
 | Escritorio | GNOME 48.7 |
@@ -117,6 +140,8 @@ Entre las aplicaciones incluidas se encuentran:
 | Arranque | BIOS y UEFI |
 | Modo Live | Disponible |
 
+---
+
 ## 💻 Requisitos recomendados
 
 - Procesador Intel o AMD de 64 bits.
@@ -125,86 +150,109 @@ Entre las aplicaciones incluidas se encuentran:
 - Hardware gráfico compatible con Linux.
 - Memoria USB de al menos 8 GB.
 
-El rendimiento y la compatibilidad pueden variar según
-el hardware utilizado.
+El rendimiento y la compatibilidad pueden variar
+según las características del equipo.
 
-## 📥 Descargar Galery OS 2.0
+---
 
-- [Descargar ISO oficial](https://sourceforge.net/projects/galery-os/files/2.0-Stable/Galery-OS-2.0-Stable-amd64.iso/download)
-- [Descargar archivo SHA-256](https://sourceforge.net/projects/galery-os/files/2.0-Stable/Galery-OS-2.0-Stable-amd64.iso.sha256/download)
-- [Todas las versiones disponibles](https://sourceforge.net/projects/galery-os/files/)
+## 📥 Descargar Galery OS 2.0 Stable
 
-### Verificar la integridad de la ISO
+### Descarga oficial
+
+[Descargar Galery OS 2.0 Stable ISO](https://sourceforge.net/projects/galery-os/files/2.0-Stable/Galery-OS-2.0-Stable-amd64.iso/download)
+
+### Verificación de integridad
+
+[Descargar archivo SHA-256](https://sourceforge.net/projects/galery-os/files/2.0-Stable/Galery-OS-2.0-Stable-amd64.iso.sha256/download)
 
 ```bash
 sha256sum -c Galery-OS-2.0-Stable-amd64.iso.sha256
 ```
 
-Comprueba que la suma coincide antes de instalar el sistema.
+Comprueba la integridad de la imagen antes de instalar
+el sistema operativo.
+
+### Todas las versiones
+
+https://sourceforge.net/projects/galery-os/files/
+
+---
 
 ## 🌍 Presencia internacional
 
-### LinuxLinks
-
-Galery OS forma parte de su catálogo de distribuciones
-Linux activas.
-
-https://www.linuxlinks.com/galery-os-debian-based-linux-distribution/
-
-### DistroScope
-
-Ficha técnica y análisis de Galery OS 2.0:
-
-https://www.distroscope.com/es/distro/galery-os/2.0/
-
-### DistroWatch
-
-Lista de espera de nuevas distribuciones Linux:
-
-https://distrowatch.com/dwres.php?resource=links#waiting
-
 ### SourceForge
 
-Plataforma oficial de distribución del proyecto:
+Plataforma oficial de distribución y descarga de Galery OS.
 
 https://sourceforge.net/projects/galery-os/
 
-### Reddit
+### LinuxLinks
 
-Comunidad oficial de Galery OS:
+Galery OS forma parte del catálogo de distribuciones Linux
+activas de LinuxLinks desde el 11 de diciembre de 2026.
 
-https://www.reddit.com/r/GaleryOS/
+Artículo oficial:
 
-## 🤝 Apoya el proyecto
+https://www.linuxlinks.com/galery-os-debian-based-linux-distribution/
 
-Puedes contribuir al crecimiento de Galery OS:
+### DistroWatch
 
-- Descargando y probando el sistema.
-- Dejando una valoración en SourceForge.
-- Comunicando errores y sugerencias.
-- Compartiendo el proyecto con la comunidad Linux.
-- Recomendando Galery OS en los catálogos de distribuciones.
-- Marcando este repositorio con una estrella en GitHub.
+El proyecto ha anunciado su incorporación a la lista de
+espera de nuevas distribuciones Linux de DistroWatch.
 
-[Soporte oficial de Galery OS](https://sourceforge.net/projects/galery-os/support)
+https://distrowatch.com/dwres.php?resource=links#waiting
+
+---
+
+## 🤝 Apoya el crecimiento de Galery OS
+
+Galery OS es un proyecto en constante evolución.
+
+Puedes contribuir a su crecimiento mediante:
+
+- Descargar y probar el sistema operativo.
+- Recomendar Galery OS a otros usuarios.
+- Compartir el proyecto con la comunidad Linux.
+- Dejar una valoración en SourceForge.
+- Comunicar errores y sugerencias.
+- Proponer nuevas funcionalidades.
+- Marcar este repositorio con una estrella en GitHub.
+
+Cada descarga, recomendación y aportación ayuda
+al crecimiento del proyecto.
+
+### Soporte oficial
+
+https://sourceforge.net/projects/galery-os/support
+
+---
 
 ## 📜 Licencias
 
 Galery OS incorpora software libre, de código abierto
-y otros componentes redistribuibles sujetos a sus
-respectivas licencias.
+y componentes redistribuibles sujetos a sus respectivas
+licencias.
 
 Debian, GNOME y los demás proyectos incorporados mantienen
 sus propias licencias y derechos de autor.
 
+---
+
 ## 👨‍💻 Fundador y desarrollador
 
-**Frank Alexis Puentes Oramas**
+### Frank Alexis Puentes Oramas
 
-Fundador y desarrollador de Galery OS.
+Fundador, creador y desarrollador de Galery OS.
+
+Un proyecto nacido de la pasión por Linux, la tecnología,
+la innovación y la personalización de los sistemas operativos.
 
 ---
 
-### 💙 Galery OS — Linux with its own personality. 🩷
+# 💙 GALERY OS 🩷
 
-*Innovación, identidad y libertad.*
+### Linux with its own personality.
+
+### Innovation · Identity · Freedom
+
+**Innovación · Identidad · Libertad**
